@@ -171,7 +171,6 @@ baladji-sales-analytics/
 ├── notebooks/
 ├── dashboard/
 ├── images/
-├── data/
 ├── README.md
 └── requirements.txt
 ```
